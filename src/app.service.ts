@@ -8,4 +8,7 @@ export class AppService {
   getHelloWorldTwo(): string {
     return 'Hello World!!!!! ';
   }
+  getHelloWorlThree(): string {
+    return 'Hello World!!!!! ';
+  }
 }
