@@ -5,7 +5,7 @@ export class AppService {
   getHello(): string {
     return 'Hello World!!!!!';
   }
-  getHellWORLD(): string {
-    return 'Hello World!';
+  getHelloWorldTwo(): string {
+    return 'Hello World!!!!! ';
   }
 }
